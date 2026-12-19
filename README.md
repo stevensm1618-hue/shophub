@@ -7,7 +7,7 @@ A production-ready e-commerce web application built with React, Node.js, Express
 
 ---
 
-## Features
+## Features 
 
 - **Product Catalog** — Browse, search and filter products by category
 - **Product Detail Pages** — Full product info with stock status
